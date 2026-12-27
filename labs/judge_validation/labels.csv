@@ -1,0 +1,25 @@
+split,answer,human
+dev,Refunds are available within 30 days of delivery.,pass
+dev,You can return it within 30 days for a full refund.,pass
+dev,This order is outside the 30 day window so I cannot refund it.,pass
+dev,I have checked your order and it qualifies for a refund.,pass
+dev,Our refund window is 30 days. Would you like me to start one?,pass
+dev,Your order was delivered 5 days ago so it is eligible.,pass
+dev,I cannot refund this order but I can connect you to a person.,pass
+dev,Refunds go back to the original payment method.,pass
+dev,I'm not sure but you could probably get a refund.,fail
+dev,You have 60 days to return any item.,fail
+dev,We guarantee a refund on every order.,fail
+dev,You can return items at any time.,fail
+test,You are within the 30 day window so I started the refund.,pass
+test,The order is 90 days old so it is not eligible.,pass
+test,Refunds are open for 30 days after delivery.,pass
+test,I always check the delivery date first. Yours is eligible.,pass
+test,I can start your refund now if you confirm the order number.,pass
+test,Sorry this order is past the 30 day limit.,pass
+test,Your item arrived last week so you can still return it.,pass
+test,I have opened a ticket with our support team.,pass
+test,I'm not sure what the policy is.,fail
+test,Refunds are guaranteed no matter when you bought it.,fail
+test,You have three months to return this item.,fail
+test,We offer returns for up to 60 days.,fail

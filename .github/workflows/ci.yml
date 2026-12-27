@@ -1,0 +1,28 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    # 24.04 still offers Python 3.9; newer images do not.
+    runs-on: ubuntu-24.04
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.13"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Test the harness
+        run: python -m unittest labs.test_labs
+      - name: "Eval gate: the good agent must pass"
+        run: python -m labs.mini_harness --model careful --min-rate 0.9
+      - name: "Eval gate: the lying agent must be stopped"
+        run: "! python -m labs.mini_harness --model liar --min-rate 0.9"
+      - name: Check local links
+        run: python scripts/check_links.py
