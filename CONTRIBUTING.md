@@ -6,7 +6,7 @@ Thank you for helping. Small fixes are as welcome as new sections.
 
 **Before adding a link**
 - It is free to read or start, and it teaches something this guide does not already cover.
-- You have read it or used it.
+- You have read or used enough of it to say who it helps.
 - If you work for the company behind it, say so in the pull request.
 
 **Style**
