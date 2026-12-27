@@ -26,8 +26,8 @@ When you evaluate an agent, you are testing the model **and** its harness togeth
 | Your goal | Read | Then do |
 |---|---|---|
 | **Use AI in my current QA role** | [1](docs/01-foundations.md), [6](docs/06-ai-in-your-current-role.md), then [3](docs/03-evals.md) | Projects 1 and 2 |
-| **Become an AI quality engineer** | All sections in order | [12-week plan](docs/learning-plan.md) |
-| **Test an AI feature that ships soon** | [3](docs/03-evals.md), [5](docs/05-testing-ai-systems.md), [7](docs/07-security-and-safety.md) | [Release checklist](docs/08-production.md#release-checklist) |
+| **Become an AI quality engineer** | All sections in order | [12-week plan](docs/11-learning-plan.md) |
+| **Test an AI feature that ships soon** | [3](docs/03-evals.md), [5](docs/05-testing-ai-systems.md), [7](docs/07-security-and-safety.md) | [Release checklist](docs/08-production.md#86-release-checklist) |
 | **Just show me something working** | [Labs](labs/README.md) | About 15 minutes |
 
 ## Contents
@@ -45,10 +45,10 @@ When you evaluate an agent, you are testing the model **and** its harness togeth
 | 8 | [Production](docs/08-production.md) | Tracing, online evals, drift, cost, release checklist |
 | 9 | [Governance](docs/09-governance.md) | EU AI Act, NIST, evidence, certifications |
 | 10 | [Projects and career](docs/10-projects-and-career.md) | Portfolio projects, interview questions, resume wording |
-| | [12-week plan](docs/learning-plan.md) | Week-by-week schedule |
-| | [Tools](docs/tools.md) | Open-source tools, and how to choose |
-| | [Free resources](docs/resources.md) | Courses, articles and papers |
-| | [Glossary](docs/glossary.md) | Plain-language definitions |
+| 11 | [12-week plan](docs/11-learning-plan.md) | Week-by-week schedule |
+| 12 | [Tools](docs/12-tools.md) | Open-source tools, and how to choose |
+| 13 | [Free resources](docs/13-resources.md) | Courses, articles and papers |
+| 14 | [Glossary](docs/14-glossary.md) | Plain-language definitions |
 
 ## Try it now
 

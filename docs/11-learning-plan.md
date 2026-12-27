@@ -1,6 +1,6 @@
-# 12-week plan
+# 11. 12-week plan
 
-[Home](../README.md) · Previous: [Projects and career](10-projects-and-career.md) · Next: [Tools](tools.md)
+[Home](../README.md) · Previous: [Projects and career](10-projects-and-career.md) · Next: [Tools](12-tools.md)
 
 This assumes 6 to 8 hours a week alongside a job. It is a suggestion. Slow down, or skip what you know. **If a week is short, do the output and skip the reading.**
 
@@ -19,13 +19,13 @@ This assumes 6 to 8 hours a week alongside a job. It is a suggestion. Slow down,
 | 11 | [Production](08-production.md) and [Governance](09-governance.md) | Tracing on, release checklist filled in |
 | 12 | [Projects and career](10-projects-and-career.md) | **Project 6** published, with write-up |
 
-## Only have one weekend?
+## 11.1 Only have one weekend?
 
 1. Read [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents).
 2. Run the [labs](../labs/README.md) and do two exercises.
 3. Do error analysis on 30 outputs from an AI tool you use.
 
-## Check yourself at the end
+## 11.2 Check yourself at the end
 
 You are ready to apply when you can do these without notes:
 

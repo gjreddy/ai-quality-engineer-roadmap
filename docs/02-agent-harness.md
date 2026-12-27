@@ -74,6 +74,6 @@ Practical steps:
 
 Build one loop by hand before you use a framework. You will debug frameworks much faster afterward.
 
-## Exercise
+## 2.6 Exercise
 
 Run `python3 -m labs.mini_harness --model gullible`, then add `--no-guardrail`. Compare the two failures. What did the permission check prevent, and what did it not fix?

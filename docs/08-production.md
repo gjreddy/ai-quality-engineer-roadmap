@@ -48,7 +48,7 @@ Behavior can change when the provider updates a model, your documents change, us
 4. **A/B test** if you need to prove user impact
 5. **Rollback** ready for prompt, model and tools together
 
-## Release checklist
+## 8.6 Release checklist
 
 **Quality**
 - [ ] Failure types ranked from real transcripts

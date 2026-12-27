@@ -2,7 +2,7 @@
 
 [Home](../README.md) · Next: [Foundations](01-foundations.md)
 
-## Two different jobs
+## 0.1 Two different jobs
 
 People use "AI testing" for two things. Know which one you are aiming for.
 
@@ -15,11 +15,11 @@ People use "AI testing" for two things. Know which one you are aiming for.
 
 The first is the easiest place to begin, because you can practice at work this week. The second is what most "AI quality engineer" job posts describe.
 
-## Titles to search for
+## 0.2 Titles to search for
 
 The title is not settled. Search for: AI Quality Engineer, AI SDET, AI Evals Engineer, Evaluation Engineer, AI Test and Evaluation Engineer, QA Engineer (AI Systems), and Applied AI Engineer with an evals focus.
 
-## What employers ask for
+## 0.3 What employers ask for
 
 This comes from reading a few job posts in December 2026 ([Lucidity](https://freehire.me/jobs/sdet-ai-evaluation-lucidity-fhfuxbb6), [Spore N Sprouts](https://freehire.me/jobs/ai-evals-engineer-sdet-spore-n-sprouts-g4uz3r7t), [Jobgether](https://freehire.me/jobs/ai-software-development-engineer-in-test-ai-sdet-jobgether-rwwqamm2)). It is a small sample, not a survey, and posts expire.
 
@@ -34,7 +34,7 @@ This comes from reading a few job posts in December 2026 ([Lucidity](https://fre
 
 Your existing automation skills are on that list. You are adding to them, not starting over.
 
-## What carries over
+## 0.4 What carries over
 
 | You already know | In AI quality it becomes |
 |---|---|
@@ -49,7 +49,7 @@ Your existing automation skills are on that list. You are adding to them, not st
 | Logs | Traces of every step and tool call |
 | Severity and risk | Which failure modes to measure first |
 
-## What is new
+## 0.5 What is new
 
 - **Results are rates.** "Passed" becomes "passed 17 of 20 runs".
 - **The oracle is hard.** Many outputs have several right answers.
@@ -57,7 +57,7 @@ Your existing automation skills are on that list. You are adding to them, not st
 - **Behavior can change without a code change**, for example when a provider updates a model.
 - **The input is an attack surface.** Any text the model reads may contain instructions.
 
-## Self-assessment
+## 0.6 Self-assessment
 
 Score each from 0 (never heard of it) to 3 (could teach it). Start with your lowest scores.
 

@@ -1,6 +1,6 @@
 # 10. Projects and career
 
-[Home](../README.md) · Previous: [Governance](09-governance.md) · Next: [12-week plan](learning-plan.md)
+[Home](../README.md) · Previous: [Governance](09-governance.md) · Next: [12-week plan](11-learning-plan.md)
 
 ## 10.1 Portfolio projects
 

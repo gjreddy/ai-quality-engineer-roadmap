@@ -109,6 +109,6 @@ These steps turn current work into relevant experience:
 3. Write your team's instruction file and quality checks for coding agents.
 4. Present a short failure analysis to your team.
 
-## Learn it free
+## 6.7 Learn it free
 
 [Playwright and agentic AI (Test Automation University)](https://testautomationu.applitools.com/playwright-agentic-ai-test-frameworks/chapter3.1.html) · [ISTQB CT-GenAI](https://istqb.org/certifications/gen-ai) (the syllabus is free to read; the exam costs money)

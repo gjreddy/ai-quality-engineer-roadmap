@@ -115,6 +115,6 @@ Test the added layer separately. For voice, that means transcription errors, acc
 
 Metamorphic testing is the most underrated item here, because it gets around the "what is the correct answer?" problem.
 
-## Fairness and accessibility
+## 5.10 Fairness and accessibility
 
 Change only a name, dialect or demographic detail and compare results. Break quality scores down by user group, since an average can hide a group that is served badly. Test AI interfaces with a screen reader too, including streamed text.

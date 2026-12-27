@@ -1,10 +1,10 @@
-# Free resources
+# 13. Free resources
 
-[Home](../README.md) · Previous: [Tools](tools.md) · Next: [Glossary](glossary.md)
+[Home](../README.md) · Previous: [Tools](12-tools.md) · Next: [Glossary](14-glossary.md)
 
 Everything here was free to read or start when reviewed in December 2026. Certificates, exams and API usage may cost money. ⭐ marks where to begin.
 
-## Courses
+## 13.1 Courses
 
 | Course | Covers |
 |---|---|
@@ -19,7 +19,7 @@ Everything here was free to read or start when reviewed in December 2026. Certif
 | [LangChain Academy](https://academy.langchain.com/) | LangGraph, and testing agents |
 | [Anthropic Academy](https://anthropic.skilljar.com/) | Claude API, MCP and agent courses |
 
-## Articles
+## 13.2 Articles
 
 **Evals**
 - ⭐ [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents), Anthropic
@@ -40,13 +40,13 @@ Everything here was free to read or start when reviewed in December 2026. Certif
 
 Several of these come from companies that sell AI products. The methods are useful, but treat product claims with normal care.
 
-## Code to read
+## 13.3 Code to read
 
 - [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) and [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code): small agent harnesses
 - [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals): how others write evals
 - [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) and [OpenAI Cookbook](https://github.com/openai/openai-cookbook): worked examples
 
-## Papers
+## 13.4 Papers
 
 You do not need to read papers to do this job. These are the ones most worth your time.
 
@@ -61,13 +61,13 @@ You do not need to read papers to do this job. These are the ones most worth you
 | [Mutation-guided test generation at Meta](https://arxiv.org/abs/2501.12862) | AI-written tests with quality checks |
 | [All Smoke, No Alarm](https://arxiv.org/abs/2606.18168) | Weak checks in agent-written tests |
 
-## Security
+## 13.5 Security
 
 - ⭐ [OWASP GenAI Security Project](https://genai.owasp.org/)
 - [PortSwigger Web LLM attacks](https://portswigger.net/web-security/llm-attacks), with labs
 - [MITRE ATLAS](https://atlas.mitre.org/)
 - [Lakera's prompt injection game](https://play.lakera.ai/agent-breaker)
 
-## Practice targets
+## 13.6 Practice targets
 
 Use your own app where you can. For classic automation practice, these are built for testing: [The Internet](https://the-internet.herokuapp.com/), [TodoMVC](https://demo.playwright.dev/todomvc/), [Restful Booker](https://restful-booker.herokuapp.com/).

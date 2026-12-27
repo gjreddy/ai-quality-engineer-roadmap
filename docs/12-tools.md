@@ -1,10 +1,10 @@
-# Tools
+# 12. Tools
 
-[Home](../README.md) · Previous: [12-week plan](learning-plan.md) · Next: [Free resources](resources.md)
+[Home](../README.md) · Previous: [12-week plan](11-learning-plan.md) · Next: [Free resources](13-resources.md)
 
 Learn one tool per category. The ideas transfer, and the tools keep changing. All repositories here were checked in December 2026 and were not archived. "Custom" means GitHub could not match a standard license, often because some folders use different terms, so read the license file.
 
-## How to choose
+## 12.1 How to choose
 
 1. Can it test **your** system, not just a prompt?
 2. Can you read the raw traces and export the data?
@@ -12,7 +12,7 @@ Learn one tool per category. The ideas transfer, and the tools keep changing. Al
 4. Does it run in your CI, and where does your data go?
 5. Would a 200-line script do? Sometimes yes.
 
-## Eval frameworks
+## 12.2 Eval frameworks
 
 | Tool | Best for | Language | License |
 |---|---|---|---|
@@ -30,7 +30,7 @@ OpenAI [announced plans to buy promptfoo](https://openai.com/index/openai-to-acq
 
 **Our suggestion:** promptfoo or DeepEval first, because results come quickly. Then Inspect, for serious agent work.
 
-## Tracing and observability
+## 12.3 Tracing and observability
 
 | Tool | Notes | License |
 |---|---|---|
@@ -40,7 +40,7 @@ OpenAI [announced plans to buy promptfoo](https://openai.com/index/openai-to-acq
 | [Opik](https://github.com/comet-ml/opik) | Tracing, evals and monitoring | Apache-2.0 |
 | [OpenLLMetry](https://github.com/traceloop/openllmetry) | Sends LLM traces to tools that support OpenTelemetry | Apache-2.0 |
 
-## Security
+## 12.4 Security
 
 | Tool | Notes | License |
 |---|---|---|
@@ -50,7 +50,7 @@ OpenAI [announced plans to buy promptfoo](https://openai.com/index/openai-to-acq
 | [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) | Programmable guardrails | Custom |
 | [Guardrails AI](https://github.com/guardrails-ai/guardrails) | Output validation | Apache-2.0 |
 
-## Test automation with AI
+## 12.5 Test automation with AI
 
 | Tool | Notes | License |
 |---|---|---|
@@ -60,7 +60,7 @@ OpenAI [announced plans to buy promptfoo](https://openai.com/index/openai-to-acq
 | [browser-use](https://github.com/browser-use/browser-use) | Browser control for agents | MIT |
 | [MCP Inspector](https://github.com/modelcontextprotocol/inspector) | Test MCP servers by hand or in CI | Custom |
 
-## Classic tools that matter more now
+## 12.6 Classic tools that matter more now
 
 | Tool | Why |
 |---|---|

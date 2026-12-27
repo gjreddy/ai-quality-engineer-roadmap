@@ -1,6 +1,6 @@
-# Glossary
+# 14. Glossary
 
-[Home](../README.md) · Previous: [Free resources](resources.md)
+[Home](../README.md) · Previous: [Free resources](13-resources.md)
 
 | Term | Plain meaning |
 |---|---|

@@ -62,7 +62,7 @@ Rule 6 catches real problems. In our lab, the `liar` agent scores 100% on the in
 | Every commit | Unit tests, schema checks, tool contract tests, with the model mocked | Must pass |
 | Prompt, model or tool change | Small regression set, a few trials each | No critical failure, no clear drop from baseline |
 | Nightly | Full suite, more trials, LLM judges | Alert on trend |
-| Before release | Full suite, red team set, human review of samples | [Release checklist](08-production.md#release-checklist) |
+| Before release | Full suite, red team set, human review of samples | [Release checklist](08-production.md#86-release-checklist) |
 | After release | Sampled live traffic | Alert and add new cases |
 
 - Treat **safety failures as zero tolerance** for the cases you test, and quality scores as thresholds.
@@ -96,9 +96,9 @@ Before you trust a score, ask:
 
 ## 4.6 Which framework?
 
-Start with [Inspect](https://inspect.aisi.org.uk/) for agents in sandboxes, [promptfoo](https://github.com/promptfoo/promptfoo) for quick config-based comparison, [DeepEval](https://github.com/confident-ai/deepeval) if you like pytest, or [Harbor](https://github.com/harbor-framework/harbor) for containerized agent tasks. Compare them in [Tools](tools.md).
+Start with [Inspect](https://inspect.aisi.org.uk/) for agents in sandboxes, [promptfoo](https://github.com/promptfoo/promptfoo) for quick config-based comparison, [DeepEval](https://github.com/confident-ai/deepeval) if you like pytest, or [Harbor](https://github.com/harbor-framework/harbor) for containerized agent tasks. Compare them in [Tools](12-tools.md).
 
-## Exercise
+## 4.7 Exercise
 
 1. Run `python3 -m labs.mini_harness --model flaky --trials 20 --min-rate 0.9`.
 2. Repeat with `--trials 200`. What happens to the interval?

@@ -78,6 +78,6 @@ In our lab, the `gullible` agent obeys the injected text. The code guardrail kee
 
 Depending on the product, also test harmful advice, self-harm and crisis handling, bias, age-appropriate behavior, over-reliance, and refusing harmless requests. Involve qualified experts for medical, legal, financial and mental health topics. Do not write those rubrics alone.
 
-## Learn it free
+## 7.7 Learn it free
 
 [PortSwigger: Web LLM attacks](https://portswigger.net/web-security/llm-attacks) with hands-on labs · [Lakera's hacking game](https://play.lakera.ai/agent-breaker) for prompt injection practice · [MITRE ATLAS](https://atlas.mitre.org/) attack techniques · [promptfoo MCP security guide](https://www.promptfoo.dev/docs/red-team/mcp-security-testing)

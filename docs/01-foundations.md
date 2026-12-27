@@ -66,6 +66,6 @@ Each arrow is a place to test. The most common mistake is testing only the final
 
 [Ollama](https://github.com/ollama/ollama) runs open models on your own machine. Small local models make more mistakes, which is useful when you are learning to find failures.
 
-## Exercise
+## 1.8 Exercise
 
 Ask a model the same question 20 times. Save every answer. Write one pass/fail rule, grade all 20 by hand, and report the rate. You have just run your first eval.

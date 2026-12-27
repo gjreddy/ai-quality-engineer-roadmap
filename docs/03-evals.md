@@ -96,12 +96,12 @@ Known judge biases include favoring the first option, longer answers, and its ow
 
 When a capability eval stays high, move it into the regression suite.
 
-## Learn it free
+## 3.8 Learn it free
 
 [Evaluating AI Agents (DeepLearning.AI)](https://www.deeplearning.ai/courses/evaluating-ai-agents) · [Hugging Face evaluation guidebook](https://github.com/huggingface/evaluation-guidebook) · [Eugene Yan on LLM evaluators](https://eugeneyan.com/writing/llm-evaluators/) · [Who Validates the Validators?](https://arxiv.org/abs/2404.12272)
 
 **Coming up:** Google and Kaggle's free [5-Day AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) runs January 25 to 29, 2027. Registration was open when this page was reviewed.
 
-## Exercise
+## 3.9 Exercise
 
 Take any AI assistant you use. Save 30 answers, do steps 1 to 4 of error analysis, and publish your ranked failure table. That table is a good first portfolio piece.
