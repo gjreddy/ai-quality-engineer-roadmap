@@ -12,7 +12,7 @@ Quality engineers are often the ones who hold the evidence, so it helps to know 
 |---|---|---|
 | [EU AI Act](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) | Law with duties based on risk level | Testing evidence, documentation, monitoring |
 | [NIST AI RMF](https://www.nist.gov/itl/ai-risk-management-framework) | Voluntary US framework: Govern, Map, Measure, Manage | "Measure" is largely evaluation work |
-| [ISO/IEC 42001](https://www.iso.org/standard/42001) | Certifiable AI management system standard (paid) | Process and audit records |
+| ISO/IEC 42001 | Certifiable AI management system standard (paid) | Process and audit records |
 
 **EU AI Act dates moved in 2026.** An amendment known as the AI Omnibus took effect on 27 July 2026. High-risk rules now apply from **2 December 2027** for sensitive uses such as employment and education, and from **2 August 2028** for AI built into regulated products. ([European Commission](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai)) Most transparency duties, such as those for chatbots, kept their August 2026 date. ([Jones Walker](https://www.joneswalker.com/en/insights/blogs/ai-law-blog/yes-august-2-still-matters-the-eu-approved-a-high-risk-ai-delay-but-most-trans.html))
 
