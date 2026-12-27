@@ -20,7 +20,7 @@ flowchart TD
 | Report | Pass rate, uncertainty, cost, latency, traces |
 | CI gate | Threshold, or comparison with a baseline |
 
-A small working version is in [labs/mini_harness/evals.py](../labs/mini_harness/evals.py).
+A small working version is in [labs/mini_harness/evals.py](../labs/mini_harness/evals.py). For a bigger one, read my [agent-eval-harness](https://github.com/gjreddy/agent-eval-harness): about 500 lines of Python that test a support agent for a pretend online store.
 
 ## 4.2 Design rules
 

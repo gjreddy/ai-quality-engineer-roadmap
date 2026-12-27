@@ -42,6 +42,7 @@ Several of these come from companies that sell AI products. The methods are usef
 
 ## 13.3 Code to read
 
+- [agent-eval-harness](https://github.com/gjreddy/agent-eval-harness): my own small eval harness, with pretend agents that fail in known ways
 - [mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) and [learn-claude-code](https://github.com/shareAI-lab/learn-claude-code): small agent harnesses
 - [Inspect Evals](https://github.com/UKGovernmentBEIS/inspect_evals): how others write evals
 - [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) and [OpenAI Cookbook](https://github.com/openai/openai-cookbook): worked examples

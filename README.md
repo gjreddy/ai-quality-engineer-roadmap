@@ -4,6 +4,8 @@ A free, open guide for SDETs, QEs and QA engineers who want to **move into AI qu
 
 It covers what to learn, in what order, where to learn it for free, and how to prove you can do it. It includes small labs that run on your laptop with no API key.
 
+Made by [Jyotheeswara Reddy Gottam](https://www.linkedin.com/in/gjreddy/). [Why and how](#who-made-this).
+
 *Last reviewed: December 2026. This field moves fast, so check dates on anything you rely on.*
 
 ## The idea in one minute
@@ -69,6 +71,14 @@ This runs an agent that says "Your refund is complete" without refunding anythin
 3. **One pass proves little.** Run repeated trials and report the uncertainty.
 4. **Test your judge** against human labels before you trust its scores.
 5. **Put hard limits in code.** A prompt is a request, not a control.
+
+## Who made this
+
+I'm [Jyotheeswara Reddy Gottam](https://www.linkedin.com/in/gjreddy/), and I've been testing online stores since 2012.
+
+I kept hearing the word "evals" and wanted to understand it properly, so I built a [tiny eval harness](https://github.com/gjreddy/agent-eval-harness) from scratch. You can read it in one sitting. This roadmap is for anybody making the same move, from SDET, QE or QA into AI quality, or bringing AI into the job they already have.
+
+I used AI to help with the research, the writing and the code. Every link was tested, and the numbers were checked at their sources, in December 2026. If something is wrong or out of date, please [tell me](CONTRIBUTING.md).
 
 ## Contributing
 
