@@ -52,7 +52,7 @@ Prompting asks "how do I word this?" Context engineering asks "what should the m
 ## 1.6 RAG (retrieval-augmented generation)
 
 ```mermaid
-flowchart LR
+flowchart TD
   D[Documents] --> C[Split into chunks] --> E[Embed and index]
   Q[Question] --> R[Retrieve chunks]
   E --> R --> G[Model writes answer] --> A[Answer with sources]

@@ -7,7 +7,7 @@
 An eval harness runs evals from start to finish. If you have built a test framework, this will feel familiar.
 
 ```mermaid
-flowchart LR
+flowchart TD
   T[Tasks] --> S[Fresh environment] --> R[Run agent, N trials] --> C[Save trace and final state]
   C --> G[Graders] --> A[Aggregate with uncertainty] --> D{Gate: ship or stop}
 ```

@@ -7,7 +7,7 @@ No test set covers everything real users do. Production is where you find the ne
 ## 8.1 The improvement loop
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Trace] --> B[Sample and score] --> C[Review failures] --> D[Add to eval set] --> E[Fix] --> F[Run evals] --> G[Release gradually] --> A
 ```
 
